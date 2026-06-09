@@ -1,0 +1,15 @@
+# Deploy config — this is a zero-build static site, so there's nothing to compile.
+# Works on Netlify (and the same idea on Vercel/Cloudflare Pages). Push to your repo → it deploys.
+
+[build]
+  publish = "."          # serve the repo root as-is
+  command = ""           # no build step
+
+# Pretty 404 (optional): create a 404.html and it'll be served automatically.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

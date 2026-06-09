@@ -1,0 +1,6 @@
+# Nothing to build, so very little to ignore.
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log

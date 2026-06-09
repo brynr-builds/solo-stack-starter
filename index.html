@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: your site title + description (shows in browser tabs & Google) -->
+  <title>Your Name — Building something great</title>
+  <meta name="description" content="A site built with the Solo Stack Method." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <!-- EDIT: your name / brand -->
+      <a href="/" class="brand">Your Name</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#newsletter" class="btn btn-sm">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <!-- EDIT: your one-line pitch -->
+        <h1>I build things worth using.</h1>
+        <p class="lead">
+          This is your site, scaffolded by the Solo Stack Method. Tell your AI agent what to change
+          and it ships — to your own repo, on your own stack.
+        </p>
+        <div class="hero-cta">
+          <a href="#newsletter" class="btn">Join the list</a>
+          <a href="#work" class="btn btn-ghost">See the work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <!-- EDIT: a paragraph about you / your project -->
+        <p>
+          Replace this with who you are and what you're building. Keep it human. The whole point of
+          this stack is that you stay in control of the story and the code.
+        </p>
+      </div>
+    </section>
+
+    <!-- WORK / FEATURES -->
+    <section id="work" class="section section-alt">
+      <div class="container">
+        <h2 class="center">What I do</h2>
+        <div class="cards">
+          <!-- EDIT: three things you offer / projects -->
+          <article class="card">
+            <h3>Thing one</h3>
+            <p>Describe it in a sentence or two. Ask your agent to turn these into real projects.</p>
+          </article>
+          <article class="card">
+            <h3>Thing two</h3>
+            <p>Each card is plain HTML — easy for you (or your agent) to edit and extend.</p>
+          </article>
+          <article class="card">
+            <h3>Thing three</h3>
+            <p>Add as many as you like. Or ask the agent to wire one to a real page.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER (pre-wired for Kit / MailerLite) -->
+    <section id="newsletter" class="section newsletter">
+      <div class="container narrow center">
+        <h2>Stay in the loop</h2>
+        <p class="muted">Drop your email and I'll send the occasional update.</p>
+        <!--
+          NEWSLETTER: this is a placeholder form. To make it actually collect emails, embed a free
+          form from your email tool and replace the <form> below. See components/newsletter.html for
+          the 2-minute setup (Kit or MailerLite — both have generous free tiers).
+        -->
+        <form class="signup" onsubmit="event.preventDefault(); this.replaceWith(document.getElementById('signup-done'));">
+          <input type="email" required placeholder="you@email.com" aria-label="Email address" />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+        <p id="signup-done" hidden class="signup-done">Thanks — you're on the list. ✓</p>
+        <p class="tiny muted">Replace this with your real Kit/MailerLite form. See <code>components/newsletter.html</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <!-- EDIT: your name + year is automatic -->
+      <span>© <span id="year"></span> Your Name</span>
+      <span class="tiny muted">Built with the <a href="https://solostackmethod.io">Solo Stack Method</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
